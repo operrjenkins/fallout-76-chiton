@@ -194,4 +194,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Fallout 76 · Updated 2026-12-30 · Shared under the MIT License*
+*Fallout 76 · Updated 2026-12-31 · Shared under the MIT License*
